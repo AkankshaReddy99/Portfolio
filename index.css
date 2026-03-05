@@ -1,0 +1,149 @@
+:root {
+    --dark-blue: #2c3e50;
+    --light-blue: #e3f2fd;
+    --text-gray: #555;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.resume-container {
+    width: 850px;
+    background: var(--white);
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.sidebar {
+    width: 35%;
+    background-color: var(--dark-blue);
+    color: white;
+    padding: 40px 30px;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid rgba(255,255,255,0.1);
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    font-size: 0.9rem;
+    margin: 15px 0;
+    opacity: 0.9;
+}
+
+.skills-section {
+    margin-top: 40px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+}
+
+.slider {
+    height: 4px;
+    background: rgba(255,255,255,0.2);
+    position: relative;
+}
+
+.fill {
+    height: 100%;
+    background: white;
+    position: relative;
+}
+
+.fill::after {
+    content: '+';
+    position: absolute;
+    right: -5px;
+    top: -8px;
+}
+.language-circle {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.outer-ring {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 8px solid rgba(255,255,255,0.2);
+    border-top: 8px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-content {
+    width: 65%;
+    padding: 40px;
+}
+
+.header {
+    background-color: var(--light-blue);
+    padding: 40px;
+    margin: -40px -40px 40px -40px;
+    position: relative;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 3rem;
+    color: var(--dark-blue);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.header h2 {
+    margin: 0;
+    font-weight: 300;
+    color: var(--text-gray);
+}
+
+.section-title {
+    background-color: var(--light-blue);
+    padding: 10px;
+    font-size: 1.2rem;
+    color: var(--dark-blue);
+}
+
+.content-block {
+    margin-bottom: 30px;
+}
+
+.entry {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+.entry strong {
+    display: block;
+    color: #000;
+    margin-top: 5px;
+}
+
+.date {
+    font-weight: bold;
+    color: var(--dark-blue);
+}
+
+.exp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
